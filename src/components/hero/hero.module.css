@@ -75,7 +75,7 @@
 .btnExplore {
   width: 210px;
   height: 49px;
-  border-radius: 0;
+  border-radius: 4px !important;
   font-family: "Chivo Mono", monospace;
   font-size: 15px;
   font-weight: 400;
@@ -96,7 +96,7 @@
 .btnContact {
   width: 207px;
   height: 48px;
-  border-radius: 0;
+  border-radius: 4px !important;
   font-family: "Chivo Mono", monospace;
   font-size: 15px;
   font-weight: 400;

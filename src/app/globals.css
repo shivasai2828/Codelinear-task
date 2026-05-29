@@ -146,7 +146,7 @@ input, textarea {
   font-size: 15px;
   font-weight: 400;
   padding: 14px 28px;
-  border-radius: var(--radius-full);
+  border-radius: 4px;
   transition: all var(--transition-base);
   white-space: nowrap;
   cursor: pointer;
